@@ -1,0 +1,25 @@
+/*  ItemListContainer */
+.item-list-container {
+  margin-top: 120px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.item-list-container h2 {
+  color: #ffffff;
+  font-size: 2rem;
+  margin: 0;
+  word-wrap: break-word;
+}
+
+/* Responsive mobile (<600px)  */
+@media (max-width: 600px) {
+  .item-list-container {
+    padding: 1rem;
+  }
+
+  .item-list-container h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+}
